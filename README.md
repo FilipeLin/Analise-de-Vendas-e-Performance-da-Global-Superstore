@@ -35,5 +35,5 @@ This project explores the Global Superstore dataset using advanced Excel techniq
 - Item ordered by Category and Market
 
 ## Dashboard
-![Global Superstore Dashboard](image/GlobalSuperstore_Dashboard.png)
+![Global Superstore Dashboard](dashboard/GlobalSuperstore_Dashboard.png)
 
